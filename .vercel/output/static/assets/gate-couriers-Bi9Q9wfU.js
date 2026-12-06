@@ -1,0 +1,1 @@
+import{c as e,d as t}from"./index-DdSGdw2o.js";import{t as n}from"./ScreenView-BWHoFkjW.js";var r=t(),i=e(`admin-gate-couriers`);function a(){return(0,r.jsx)(n,{screen:i})}var o=a;export{o as component};

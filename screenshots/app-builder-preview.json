@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Swiggy Campus Connect",
+      "hasCanvas": false,
+      "bodyTextLen": 1674,
+      "bodyTextHash": "714fd847c00820989f2e09f59fb6f7da1f490bc6b74bbfc8162b5e15f4f9a79e",
+      "bodyTextPrefix": "Skip to content CC Campus Connect Student last-mile · Phase 1 Cu",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Swiggy Campus Connect",
+      "hasCanvas": false,
+      "bodyTextLen": 1668,
+      "bodyTextHash": "d1262fa075f1076afa9dcbefd0928a9432737818b62419fb5f0713e8adf25040",
+      "bodyTextPrefix": "Skip to content CC Campus Connect Student last-mile · Phase 1 Cu",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

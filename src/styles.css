@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "../campus-connect/frontend/src/styles/global.css";
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
